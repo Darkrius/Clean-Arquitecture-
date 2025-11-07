@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: practicando-clean-arquitecture
+
+  datasource:
+    # Reemplaza con los datos de tu BBDD
+    url: jdbc:sqlserver://localhost:1433;databaseName=tuBaseDeDatos;encrypt=false
+    username: tuUsuario
+    password: tuPassword
+    driver-class-name: com.microsoft.sqlserver.jdbc.SQLServerDriver
